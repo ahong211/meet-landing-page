@@ -49,3 +49,78 @@ nav {
     padding-top: var(--spacing-1000);
   }
 }
+
+h1 {
+  font-size: 2.5rem;
+  line-height: 1.1;
+  font-weight: var(--font-weight-black);
+}
+
+p {
+  line-height: 1.5;
+  color: var(--color-slate-600);
+}
+
+.btn {
+  font-size: 1rem;
+  font-weight: var(--font-weight-black);
+  line-height: 1.5;
+  color: var(--color-white);
+  padding: var(--spacing-200) var(--spacing-500);
+  border-radius: 29px;
+  text-decoration: none;
+  cursor: pointer;
+  max-width: fit-content;
+}
+
+.hero {
+  text-align: center;
+  padding-top: var(--spacing-1000);
+  overflow: hidden;
+}
+
+.hero__image {
+  max-width: 110%;
+  height: auto;
+  margin-inline: -5%;
+}
+
+.hero__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-300);
+  padding: var(--spacing-600) var(--spacing-400) var(--spacing-400);
+}
+
+.hero__content h1 > span {
+  display: block;
+}
+
+.hero__btn-group a {
+  display: block;
+  margin-inline: auto;
+}
+
+.hero__btn-group a:first-child {
+  margin-bottom: var(--spacing-200);
+}
+
+.btn--primary {
+  background-color: var(--color-cyan-600);
+}
+
+.btn--primary:hover {
+  background-color: hsl(192, 54%, 64%);
+}
+
+.hero__btn-group .btn--primary > span {
+  color: var(--color-cyan-300);
+}
+
+.btn--secondary {
+  background-color: var(--color-purple-600);
+}
+
+.btn--secondary:hover {
+  background-color: hsl(268, 55%, 71%);
+}
