@@ -124,3 +124,29 @@ p {
 .btn--secondary:hover {
   background-color: hsl(268, 55%, 71%);
 }
+
+.features {
+  padding: var(--spacing-400) var(--spacing-400) var(--spacing-800);
+}
+
+.divider__line {
+  display: block;
+  height: var(--spacing-1000);
+  width: fit-content;
+  border-left: 1px solid var(--color-slate-300);
+  margin-inline: auto;
+}
+
+.divider__circle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: var(--spacing-700);
+  height: var(--spacing-700);
+  border-radius: 50%;
+  border: 1px solid var(--color-slate-300);
+  margin: auto;
+  line-height: 1.5;
+  font-weight: var(--font-weight-black);
+  color: var(--color-slate-600);
+}
