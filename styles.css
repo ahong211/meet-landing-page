@@ -56,6 +56,13 @@ h1 {
   font-weight: var(--font-weight-black);
 }
 
+h2 {
+  font-weight: var(--font-weight-black);
+  font-size: 2rem;
+  line-height: 1.1;
+  color: var(--color-slate-900);
+}
+
 p {
   line-height: 1.5;
   color: var(--color-slate-600);
@@ -126,6 +133,8 @@ p {
 }
 
 .features {
+  display: grid;
+  gap: var(--spacing-800);
   padding: var(--spacing-400) var(--spacing-400) var(--spacing-800);
 }
 
@@ -149,4 +158,37 @@ p {
   line-height: 1.5;
   font-weight: var(--font-weight-black);
   color: var(--color-slate-600);
+}
+
+.features__image-layout {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: var(--spacing-200);
+  width: 100%;
+}
+
+.features__image {
+  width: 100%;
+  height: auto;
+  border-radius: var(--spacing-100);
+}
+
+.features__content {
+  text-align: center;
+}
+
+.overline {
+  display: block;
+  margin-bottom: var(--spacing-200);
+  font-weight: var(--font-weight-black);
+  font-size: 0.75rem;
+  letter-spacing: var(--spacing-50);
+  line-height: 1.1;
+  color: var(--color-cyan-600);
+  text-transform: uppercase;
+}
+
+.features__body {
+  margin-top: var(--spacing-400);
 }
