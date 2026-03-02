@@ -8,6 +8,9 @@
   --color-slate-300: hsl(240, 18%, 85%);
   --color-white: hsl(0, 0%, 98%);
 
+  --color-cyan-hover: hsl(192, 54%, 64%);
+  --color-purple-hover: hsl(268, 55%, 71%);
+
   --font-family: "Red Hat Display", sans-serif;
   --font-weight-black: 900;
   --font-weight-medium: 500;
@@ -24,6 +27,7 @@
   --spacing-200: 1rem; /* 16px */
   --spacing-100: 0.5rem; /* 8px */
   --spacing-50: 0.25rem; /* 4px */
+  --spacing-overlap: -1.75rem /* -28px */;
 }
 
 *,
@@ -68,7 +72,12 @@ p {
   color: var(--color-slate-600);
 }
 
+.banner {
+  text-align: center;
+}
+
 .btn {
+  display: block;
   font-size: 1rem;
   font-weight: var(--font-weight-black);
   line-height: 1.5;
@@ -104,7 +113,6 @@ p {
 }
 
 .hero__btn-group a {
-  display: block;
   margin-inline: auto;
 }
 
@@ -117,7 +125,7 @@ p {
 }
 
 .btn--primary:hover {
-  background-color: hsl(192, 54%, 64%);
+  background-color: var(--color-cyan-hover);
 }
 
 .hero__btn-group .btn--primary > span {
@@ -129,7 +137,7 @@ p {
 }
 
 .btn--secondary:hover {
-  background-color: hsl(268, 55%, 71%);
+  background-color: var(--color-purple-hover);
 }
 
 .features {
@@ -140,9 +148,9 @@ p {
 
 .divider__line {
   display: block;
+  width: 1px;
   height: var(--spacing-1000);
-  width: fit-content;
-  border-left: 1px solid var(--color-slate-300);
+  background-color: var(--color-slate-300);
   margin-inline: auto;
 }
 
@@ -157,6 +165,7 @@ p {
   margin: auto;
   line-height: 1.5;
   font-weight: var(--font-weight-black);
+  background-color: var(--color-white);
   color: var(--color-slate-600);
 }
 
@@ -191,4 +200,43 @@ p {
 
 .features__body {
   margin-top: var(--spacing-400);
+}
+
+.divider--overlap {
+  position: relative;
+  z-index: 1;
+  margin-bottom: var(--spacing-overlap);
+}
+
+.banner__content {
+  display: grid;
+  gap: var(--spacing-300);
+  background-image:
+    linear-gradient(hsl(192, 37%, 48%, 0.8)),
+    url("assets/mobile/image-footer.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  padding: var(--spacing-800) var(--spacing-400);
+}
+
+.banner__header {
+  color: var(--color-white);
+}
+
+.banner__description {
+  color: var(--color-white);
+}
+
+.btn--banner {
+  background-color: var(--color-purple-600);
+  margin-inline: auto;
+}
+
+.btn--banner:hover {
+  background-color: var(--color-purple-hover);
+}
+
+.btn--banner span {
+  color: var(--color-purple-300);
 }
