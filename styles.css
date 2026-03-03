@@ -334,7 +334,7 @@ p {
   margin-bottom: var(--spacing-overlap);
 }
 
-.banner {
+.footer {
   text-align: center;
 
   @media (min-width: 63.5rem) {
@@ -342,7 +342,7 @@ p {
   }
 }
 
-.banner__content {
+.footer__content {
   background-image:
     linear-gradient(hsl(192, 37%, 48%, 0.8)),
     url("assets/mobile/image-footer.jpg");
@@ -366,7 +366,7 @@ p {
   }
 }
 
-.banner__wrapper {
+.footer__wrapper {
   display: grid;
   gap: var(--spacing-300);
 
@@ -383,7 +383,7 @@ p {
   }
 }
 
-.banner__header {
+.footer__header {
   color: var(--color-white);
 
   @media (min-width: 63.5rem) {
@@ -391,7 +391,7 @@ p {
   }
 }
 
-.banner__description {
+.footer__description {
   color: var(--color-white);
 
   @media (min-width: 63.5rem) {
@@ -399,16 +399,16 @@ p {
   }
 }
 
-.btn--banner {
+.btn--footer {
   flex-shrink: 0;
   background-color: var(--color-purple-600);
   margin-inline: auto;
 }
 
-.btn--banner:hover {
+.btn--footer:hover {
   background-color: var(--color-purple-hover);
 }
 
-.btn--banner span {
+.btn--footer span {
   color: var(--color-purple-300);
 }
