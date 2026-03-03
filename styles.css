@@ -172,6 +172,8 @@ p {
   }
 
   @media (min-width: 63.5rem) {
+    padding-top: 1.4375rem;
+    padding-bottom: 1.4375rem;
     flex-shrink: 0;
     align-self: center;
   }
