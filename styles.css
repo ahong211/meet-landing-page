@@ -51,7 +51,7 @@ nav {
   padding: var(--spacing-600) var(--spacing-1000) 0;
   text-align: center;
 
-  @media (min-width: 64rem) {
+  @media (min-width: 63.5rem) {
     padding-top: var(--spacing-1000);
   }
 }
@@ -64,6 +64,10 @@ h1 {
   @media (min-width: 37.5rem) {
     font-size: 3rem;
   }
+
+  @media (min-width: 63.5rem) {
+    font-size: 4rem;
+  }
 }
 
 h2 {
@@ -75,15 +79,19 @@ h2 {
   @media (min-width: 37.5rem) {
     font-size: 2.25rem;
   }
+
+  @media (min-width: 63.5rem) {
+    font-size: 2.5rem;
+  }
 }
 
 p {
   line-height: 1.5;
   color: var(--color-slate-600);
-}
 
-.banner {
-  text-align: center;
+  @media (min-width: 63.5rem) {
+    font-size: 1.125rem;
+  }
 }
 
 .btn {
@@ -96,19 +104,59 @@ p {
   border-radius: 29px;
   text-decoration: none;
   cursor: pointer;
-  max-width: fit-content;
+  width: fit-content;
 }
 
 .hero {
+  @media (min-width: 63.5rem) {
+    display: flex;
+    justify-content: center;
+    padding-top: var(--spacing-800);
+    padding-bottom: var(--spacing-800);
+  }
+}
+
+.hero__wrapper {
   text-align: center;
   padding-top: var(--spacing-800);
   overflow: hidden;
+
+  @media (min-width: 63.5rem) {
+    display: flex;
+    justify-content: center;
+    gap: 8rem;
+    max-height: 22.5rem;
+    max-width: 93.75rem;
+    padding: 0;
+  }
 }
 
 .hero__image {
   max-width: 110%;
   height: auto;
   margin-inline: -5%;
+
+  @media (min-width: 63.5rem) {
+    display: none;
+  }
+}
+
+.hero__image--left,
+.hero__image--right {
+  display: none;
+
+  @media (min-width: 63.5rem) {
+    display: block;
+    flex: 0 0 auto;
+  }
+}
+
+.hero__image--left {
+  align-self: flex-start;
+}
+
+.hero__image--right {
+  align-self: flex-end;
 }
 
 .hero__content {
@@ -118,9 +166,14 @@ p {
   padding: var(--spacing-600) var(--spacing-400) var(--spacing-400);
 
   @media (min-width: 37.5rem) {
-    padding: var(--spacing-900) 0 var(--spacing-400);
+    padding: var(--spacing-800) 0 var(--spacing-400);
     max-width: 28rem;
     margin-inline: auto;
+  }
+
+  @media (min-width: 63.5rem) {
+    flex-shrink: 0;
+    align-self: center;
   }
 }
 
@@ -180,6 +233,10 @@ p {
   @media (min-width: 37.5rem) {
     padding: var(--spacing-700) var(--spacing-400) var(--spacing-800);
   }
+
+  @media (min-width: 63.5rem) {
+    padding: var(--spacing-700) var(--spacing-1000) var(--spacing-900);
+  }
 }
 
 .divider__line {
@@ -216,6 +273,12 @@ p {
     grid-template-columns: repeat(4, 1fr);
     grid-template-rows: 1fr;
   }
+
+  @media (min-width: 63.5rem) {
+    gap: var(--spacing-400);
+    max-width: 70rem;
+    margin-inline: auto;
+  }
 }
 
 .features__image {
@@ -230,6 +293,10 @@ p {
   @media (min-width: 37.5rem) {
     max-width: var(--max-width-containers);
     margin-inline: auto;
+  }
+
+  @media (min-width: 63.5rem) {
+    max-width: 34rem;
   }
 }
 
@@ -246,6 +313,15 @@ p {
   @media (min-width: 37.5rem) {
     font-size: 0.875rem;
   }
+
+  @media (min-width: 63.5rem) {
+    font-size: 1rem;
+  }
+}
+
+.features__title {
+  max-width: 28rem;
+  margin-inline: auto;
 }
 
 .features__body {
@@ -256,6 +332,14 @@ p {
   position: relative;
   z-index: 1;
   margin-bottom: var(--spacing-overlap);
+}
+
+.banner {
+  text-align: center;
+
+  @media (min-width: 63.5rem) {
+    text-align: left;
+  }
 }
 
 .banner__content {
@@ -272,6 +356,14 @@ p {
       linear-gradient(hsl(192, 37%, 48%, 0.8)),
       url("assets/tablet/image-footer.jpg");
   }
+
+  @media (min-width: 63.5rem) {
+    background-image:
+      linear-gradient(hsl(192, 37%, 48%, 0.8)),
+      url("assets/desktop/image-footer.jpg");
+
+    padding: var(--spacing-1400) var(--spacing-1000);
+  }
 }
 
 .banner__wrapper {
@@ -282,17 +374,33 @@ p {
     max-width: var(--max-width-containers);
     margin-inline: auto;
   }
+
+  @media (min-width: 63.5rem) {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-800);
+    max-width: 70rem;
+  }
 }
 
 .banner__header {
   color: var(--color-white);
+
+  @media (min-width: 63.5rem) {
+    max-width: 29rem;
+  }
 }
 
 .banner__description {
   color: var(--color-white);
+
+  @media (min-width: 63.5rem) {
+    max-width: 22.25rem;
+  }
 }
 
 .btn--banner {
+  flex-shrink: 0;
   background-color: var(--color-purple-600);
   margin-inline: auto;
 }

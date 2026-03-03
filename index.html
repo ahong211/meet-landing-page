@@ -26,23 +26,42 @@
     </nav>
     <main>
       <section class="hero">
-        <img
-          class="hero__image"
-          src="assets/tablet/image-hero.png"
-          alt="collage of round headshots of people smiling"
-        />
-        <div class="hero__content">
-          <h1>Group Chat <span>for Everyone</span></h1>
+        <div class="hero__wrapper">
+          <!-- Tablet and mobile only -->
+          <img
+            class="hero__image"
+            src="assets/tablet/image-hero.png"
+            alt="collage of round headshots of people smiling"
+          />
 
-          <p>
-            Meet makes it easy to connect with others face-to-face virtually and
-            collaborate across any device.
-          </p>
+          <!-- Desktop -->
+          <img
+            class="hero__image--left"
+            src="assets/desktop/image-hero-left.png"
+            alt="circular collage of people smiling"
+          />
+          <div class="hero__content">
+            <h1>Group Chat <span>for Everyone</span></h1>
 
-          <div class="hero__btn-group">
-            <a href="#" class="btn btn--primary">Download <span>v1.3</span></a>
-            <a href="#" class="btn btn--secondary">What is it?</a>
+            <p>
+              Meet makes it easy to connect with others face-to-face virtually
+              and collaborate across any device.
+            </p>
+
+            <div class="hero__btn-group">
+              <a href="#" class="btn btn--primary"
+                >Download <span>v1.3</span></a
+              >
+              <a href="#" class="btn btn--secondary">What is it?</a>
+            </div>
           </div>
+
+          <!-- Desktop -->
+          <img
+            class="hero__image--right"
+            src="assets/desktop/image-hero-right.png"
+            alt="circular collage of people smiling"
+          />
         </div>
       </section>
 
@@ -77,7 +96,7 @@
 
         <div class="features__content">
           <span class="overline">Built for modern use</span>
-          <h2>Smarter meetings, all in one place</h2>
+          <h2 class="features__title">Smarter meetings, all in one place</h2>
           <p class="features__body">
             Send messages, share files, show your screen, and record your
             meetings — all in one workspace. Control who can join with
